@@ -1,0 +1,29 @@
+{
+  "name": "agent-handoff",
+  "version": "0.1.0",
+  "description": "OpenCode Desktop: open installed CLI agents (Claude Code, Codex, Gemini) in the session terminal with the session context",
+  "type": "module",
+  "license": "MIT",
+  "repository": "https://github.com/iBoundless/opencode-agent-handoff",
+  "exports": {
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@opencode/client": "2.4.1",
+    "@opencode/plugin": "2.4.1",
+    "effect": "*",
+    "solid-js": "^1.9.0",
+    "typescript": "^5.6.0",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}
