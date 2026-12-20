@@ -20,7 +20,13 @@ GUI-плагин для **OpenCode Desktop**: автоматически опр�
 
 ### Вариант 2. Локально
 
-Склонируйте репозиторий (готовый бандл `dist/gui-experimental.cjs` уже включён) в папку автозагрузки `~/.opencode/plugins/agent-handoff` или укажите путь к папке в `plugins` вашего `opencode.json`.
+Склонируйте репозиторий в папку автозагрузки `~/.opencode/plugins/agent-handoff` или укажите путь к папке в `plugins` вашего `opencode.json`. Сборка не нужна: плагин в формате OpenCode Desktop (контракт 1.22) лежит в `gui/` (`gui/plugin.toml` + `gui/init.ts`), хост загружает исходники напрямую.
+
+При подключении OpenCode Desktop по SSH плагин указывается в `opencode.json` на компьютере с Desktop: GUI-плагины загружает клиент, а не удалённый сервер.
+
+### Разрешения
+
+Плагин запрашивает возможности `terminal` (открыть вкладку терминала и выбрать её) и `server-write` (запустить проверку `PATH` и создать терминал на сервере сессии). Подтвердите их в Desktop при первом включении плагина.
 
 ## Использование
 
@@ -39,8 +45,6 @@ GUI-плагин для **OpenCode Desktop**: автоматически опр�
     {
       "package": "agent-handoff@git+https://github.com/iBoundless/opencode-agent-handoff.git",
       "options": {
-        // Команда показа терминала, если вкладка не открылась автоматически ("" — отключить)
-        "revealCommand": "terminal.toggle",
         // Дополнительные или переопределённые CLI-агенты
         "agents": [
           { "id": "my-agent", "title": "My Agent", "bin": "my-agent", "promptFlag": "--prompt" }
@@ -57,13 +61,6 @@ GUI-плагин для **OpenCode Desktop**: автоматически опр�
 npm install
 npm run typecheck
 npm test
-npm run build
-```
-
-Для автопересборки при разработке:
-
-```bash
-npm run dev
 ```
 
 ## Лицензия

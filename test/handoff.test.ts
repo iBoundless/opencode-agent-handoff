@@ -1,6 +1,6 @@
 import { test } from "node:test"
 import assert from "node:assert/strict"
-import { buildHandoffPrompt, LIMITS } from "../src/context.ts"
+import { buildHandoffPrompt, LIMITS } from "../gui/context.ts"
 import {
   agentsFromOptions,
   BUILTIN_AGENTS,
@@ -8,7 +8,7 @@ import {
   filterInstalledAgents,
   launchArgs,
   parseDetectedBins,
-} from "../src/agents.ts"
+} from "../gui/agents.ts"
 import { spawnSync } from "node:child_process"
 
 const base = { sessionID: "ses_test", title: "Demo", directory: "/srv/p" }

@@ -1,0 +1,20 @@
+{
+  "command.title": "Передать сессию CLI-агенту",
+  "command.description": "Открыть Claude Code, Codex или другой CLI-агент во вкладке терминала с контекстом сессии",
+  "command.group": "Сессия",
+  "pick.title": "Какому агенту передать сессию?",
+  "pick.detecting": "Ищу установленных CLI-агентов…",
+  "pick.noneFound": "Установленные CLI-агенты не найдены, показываю полный список",
+  "preview.title": "Передача сессии: {{agent}}",
+  "preview.description": "Этот текст агент получит первым сообщением. Его можно отредактировать.",
+  "preview.loading": "Собираю контекст сессии…",
+  "preview.chars": "{{count}} символов",
+  "preview.launch": "Запустить",
+  "preview.empty": "Без контекста",
+  "preview.cancel": "Отмена",
+  "error.noSession": "Откройте сессию, чтобы передать её агенту",
+  "error.context": "Не удалось прочитать сессию",
+  "error.launch": "Не удалось открыть терминал",
+  "launched": "{{agent}} запущен во вкладке терминала «{{title}}»",
+  "launched.show": "Показать терминал"
+}

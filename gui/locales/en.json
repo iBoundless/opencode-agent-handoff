@@ -1,0 +1,20 @@
+{
+  "command.title": "Hand off session to CLI agent",
+  "command.description": "Open Claude Code, Codex or another CLI agent in a terminal tab with the session context",
+  "command.group": "Session",
+  "pick.title": "Which agent should take over?",
+  "pick.detecting": "Detecting installed CLI agents…",
+  "pick.noneFound": "No installed CLI agents found, showing full list",
+  "preview.title": "Hand off to {{agent}}",
+  "preview.description": "The agent receives this text as its first message. You can edit it.",
+  "preview.loading": "Collecting session context…",
+  "preview.chars": "{{count}} characters",
+  "preview.launch": "Launch",
+  "preview.empty": "Without context",
+  "preview.cancel": "Cancel",
+  "error.noSession": "Open a session to hand it off",
+  "error.context": "Could not read the session",
+  "error.launch": "Could not open a terminal",
+  "launched": "{{agent}} started in terminal tab \"{{title}}\"",
+  "launched.show": "Show terminal"
+}

@@ -1,0 +1,7 @@
+id = "agent-handoff"
+name = "Agent Handoff"
+description = "Передать сессию CLI-агенту (Claude Code, Codex, agy, Gemini) во вкладке терминала с контекстом сессии: /handoff"
+version = "0.2.0"
+contract = "1.22"
+entry = "init.ts"
+capabilities = ["terminal", "server-write"]
